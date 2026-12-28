@@ -46,7 +46,7 @@ Private $scores blocked: Cannot access private property StudentRecord::$scores
 Readonly $studentId blocked: Cannot modify readonly property StudentRecord::$studentId
 ```
 
-### In your README
+### Answers
 
 `private` controls who can access a property: only code inside the class. `readonly` controls how often it can change: it is set once and cannot be changed afterwards.
 
@@ -66,7 +66,7 @@ bool(true)
 Parent of SmartPhone: ElectronicItem
 ```
 
-### In your README
+### Answers
 
 `$name` is protected, so subclasses, including SmartPhone, can use `$this->name`. `$sku` is private, so only code written inside Product can use it. SmartPhone has to call `getSku()` instead.
 
@@ -91,7 +91,7 @@ Total fees: GHS 10.50
 Invalid MoMo rejected: Phone must be 10 digits starting with 0.
 ```
 
-### In your README
+### Answers
 
 `checkout()` accepts any `PaymentMethod` and calls `getName()` and `getFee()`. PHP runs the version of those methods that belongs to the object passed in, so each object gives a different result.
 
@@ -122,7 +122,7 @@ Saved MD:  q4-abstraction/output/lab1.md
 Cannot instantiate ReportExporter: Cannot instantiate abstract class ReportExporter
 ```
 
-### In your README
+### Answers
 
 `export()` is final so that every report follows the same steps: header, rows and footer. `formatHeader()` and `formatRow()` are abstract because each format does these differently, so each subclass must write its own.
 
